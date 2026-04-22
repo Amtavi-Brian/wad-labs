@@ -1,73 +1,96 @@
 <!-- 1 document type declaration -->
- <!DOCTYPE html>
- <!-- 2 root element -->
+<!DOCTYPE html>
+<!-- 2 root element -->
 <html>
-       <!-- 3. the head-->
+<!-- 3. the head-->
+
 <head>
- <!-- 4 the head page info that is not displayed in the content-->
-   
+    <!-- 4 the head page info that is not displayed in the content-->
+
     <meta charset=" ütf-8"> <!--empty or void element-->
     <meta name="äuthor" content="Caleb">
-    <meta name ="description" contnt="GTA 6">
+    <meta name="description" contnt="GTA 6">
     <meta name="keywords" content=" games , gta. gaaming">
     <!--@TODO : Add some other meta tags-->
     <!-- 5 title-->
-     <title> GTA 6</title>
-      </head>
-      <!-- 6 body contains the page content-->
-    <body>
-        <!-- Add header semantic tag -->
-<!-- Add header semantic tag -->
+    <title> GTA 6</title>
+</head>
+<!-- 6 body contains the page content-->
 
-<!-- Add main heading -->
+<body>
+    <!-- Add header semantic tag -->
+    <!-- Add header semantic tag -->
 
-<!-- Make "Rockstar Games" bold -->
+    <!-- Add main heading -->
 
+    <!-- Make "Rockstar Games" bold -->
 
-<header>
-<h1>Grand Theft Auto VI</h1>
-<h4>The next generation open-world crime game by <b>Rockstar Games.</b></h4>
-<!-- Add navigation semantic tag -->
 
-<!-- Convert items into an unordered list -->
+    <header>
+        <h1>Grand Theft Auto VI</h1>
+        <h4>The next generation open-world crime game by <b>Rockstar Games.</b></h4>
+        <!-- Add navigation semantic tag -->
 
-<!-- Wrap each item in a link -->
+        <!-- Convert items into an unordered list -->
 
-<!-- Add id links pointing to sections -->
- <nav> <!-- semantic tag-->
-    <ul>
-<li>
-    <a href=" about.html">About GTA 6</a>
-</li> <!-- list of item-->
-<li>
-    <a href="#features"> Features</a>
-</li> <!-- list of item-->
-<li> <a href="#characters" target ="_blank">Characters
+        <!-- Wrap each item in a link -->
 
-</a></li> <!-- list of item-->
-<li><a href="https://www.rockstargames.com/VI" target="_blanl" >Official page</a></li> <!-- list of item-->
-</ul>
-</nav>
-</header>
+        <!-- Add id links pointing to sections -->
+        <nav> <!-- semantic tag-->
+            <ul>
+                <li>
+                    <a href=" about.html">About GTA 6</a>
+                </li> <!-- list of item-->
+                <li>
+                    <a href="#features"> Features</a>
+                </li> <!-- list of item-->
+                <li> <a href="#characters" target="_blank">Characters
 
-<!-- Add main semantic tag -->
+                    </a></li> <!-- list of item-->
+                <li><a href="https://www.rockstargames.com/VI" target="_blanl">Official page</a></li>
+                <!-- list of item-->
+            </ul>
+        </nav>
+    </header>
 
-<!-- Add section with id="about" -->
+    <!-- Add main semantic tag -->
+    <main>
+        <!-- Add section with id="about" -->
 
-<!-- Add section heading -->
+        <!-- Add section heading -->
 
-<!-- Add paragraphs -->
+        <!-- Add paragraphs -->
 
-<!-- Make "GTA 6" bold -->
+        <!-- Make "GTA 6" bold -->
 
-<!-- Make "Vice City" italic -->
+        <!-- Make "Vice City" italic -->
 
-<!-- Add title attribute to second paragraph -->
-About the Game GTA 6 is expected to take players back to Vice City with a massive open world, new characters, and improved gameplay mechanics.
+        <!-- Add title attribute to second paragraph -->
+        <section id="about" name="about">
+            <h2>About the Game</h2>
+            <p><b>GTA 6</b> is expected to take players back to <i>Vice City</i> with a massive open world, new
+                characters,
+                and improved gameplay mechanics.</p>
 
+        </section>
+        <section id="features">
 
+            <h2>Expected Features</h2>
+            <h5>Gameplay Features</h5>
+            <ul>
+                <li>Open world exploration</li>
+                <li>Dynamic weather system</li>
+                <li>Multiple playable characters</li>
+                <li>Improved AI</li>
+            </ul><!-- unordered list for features  bullets (....)-->
+            <ol>
+                <li>Enhanced graphics</li>
+                <li>Larger map</li>
+                <li>Realistic NPC behavior</li>
+                <li>Enhanced vehicles</li>
+            </ol><!-- ordered list for features (1, 2 ,3)-->
+        </section>
 
-This paragraph includes an example of an attribute (tooltip text).
 
 
 
@@ -75,138 +98,79 @@ This paragraph includes an example of an attribute (tooltip text).
 
 
 
-<!-- Add section with id="features" -->
 
-<!-- Add subsection headings -->
 
-<!-- Convert first group into unordered list -->
 
-<!-- Convert second group into ordered list -->
+        <!-- Add section with id="features" -->
 
+        <!-- Add subsection headings -->
 
+        <!-- Convert first group into unordered list -->
 
-Expected Features
+        <!-- Convert second group into ordered list -->
 
 
+        <!-- Add section with id="characters" -->
 
-Gameplay Features
+        <!-- Use article tag for each character -->
 
+        <!-- Add headings for names -->
 
+        <!-- Add paragraphs -->
 
-Open world exploration
+        <!-- Make "first female protagonists" bold -->
 
-Dynamic weather system
+        <!-- Make "Bonnie and Clyde" italic -->
 
-Multiple playable characters
 
-Improved AI
+        <section id="characters">
+            <h2>Main Characters</h2>
+            <article>
+                <h4>Lucia </h4>
+                <p>Lucia is one of the first female protagonists in GTA history. She is known for her bold personality
+                    and criminal background</p>
+                <article>
+                    <h4>Jason</h4>
+                    <p>Jason partners with Lucia in a story inspired by Bonnie and Clyde-style adventures.</p>
+                </article>
+        </section>
 
+        <!-- Add section for image -->
 
+        <!-- Add image tag below -->
 
+        <!-- Use src attribute -->
 
+        <!-- Use alt attribute -->
 
-New Improvements
+        <!-- Use width attribute -->
 
 
+        <section id="logo">
+            <h2>Game Previews</h2>
+            <img src = "https://www.rockstargames.com/VI/_next/image?url=%2FVI%2F_next%2Fstatic%2Fmedia%2FJason_and_Lucia_01_With_Logos_landscape.8596f77a.jpg&w=3840&q=75" alt = "GTA 6 Logo image" width = "50%">
+            
 
-Better graphics
-
-Larger map
-
-Realistic NPC behavior
-
-Enhanced vehicles
-
-
-
-
-
-
-
-<!-- Add section with id="characters" -->
-
-<!-- Use article tag for each character -->
-
-<!-- Add headings for names -->
-
-<!-- Add paragraphs -->
-
-<!-- Make "first female protagonists" bold -->
-
-<!-- Make "Bonnie and Clyde" italic -->
-
-
-
-Main Characters
-
-
-
-Lucia
-
-
-
-Lucia is one of the first female protagonists in GTA history. She is known for her bold personality and criminal
-
-background.
-
-
-
-
-
-Jason
-
-
-
-Jason partners with Lucia in a story inspired by Bonnie and Clyde-style adventures.
-
-
-
-
-
-
-
-<!-- Add section for image -->
-
-<!-- Add image tag below -->
-
-<!-- Use src attribute -->
-
-<!-- Use alt attribute -->
-
-<!-- Use width attribute -->
-
-
-
-Game Preview
-
-
-
-GTA 6 Logo image
-
-
-
-
-
-
-
-<!-- Close main semantic tag -->
-
-
-
-
-
-
-
-<!-- Add footer semantic tag -->
-
-<!-- Wrap content in paragraph -->
-
-<!-- Add horizontal rule above footer -->
-
-<!-- add copyright symbol -->
-
-2026 GTA 6 Fan Page | Created for HTML Learning
-        </body>
+        </section>
 
     
+    </main>
+    <footer>
+        <!-- Add footer semantic tag -->
+
+        <!-- Wrap content in paragraph -->
+
+        <!-- Add horizontal rule above footer -->
+
+        <!-- add copyright symbol -->
+         <hr>
+
+        <p>2026 GTA 6 Fan Page | Created for HTML Learning</p>
+
+    </footer>
+
+
+</body>
+
+
 </html>
