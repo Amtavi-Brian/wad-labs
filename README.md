@@ -32,9 +32,9 @@ php/
     <tr>
       <td>
         <ul>
-          <li>Brian Amtavi</li>
+          <li>Amtavi</li>
           <li>220559</li>
-          <li>  brian.amtavi@strathmore.edu</li>
+          <li>  brian.amtavi@strathmore.edu.</li>
         </ul>
       </td>
     </tr>
