@@ -1,0 +1,13 @@
+/*Style CSS*/
+input{
+    width: 100%;
+}
+.form-group{
+    width: 100%
+}
+#reg-from{
+    background-color: rgb(66, 140, 204);
+}
+body{
+    background-color:aquamarine;
+}
