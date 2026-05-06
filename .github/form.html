@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <title< HTML Forms < />
+</head>
+
+<body>
+    <h2>Simple Form</h2>
+    <!--- Form- receving user input -->
+    <form>
+        <!-- input text-->
+        <label> Username </label>
+        <input type="text" name="username">
+        <!-- input textare-->
+        <label>Opinion</label>
+        <textarea name="opinion">
+                        </textarea>
+        <!--submit input buton -->
+        <input type="submit" value="Submit form">
+    </form>
+    <section id="registration form">
+        <h2>Regitration Form</h2>
+        <form id="reg-form" name=" reg-form" method="get" action="post.php">
+            <div class="form-group">
+                <label id="fname"> First Name</label>
+                <input type="text" name="fname" id="fname">
+            </div>
+            <div class="form-group">
+                <label id="fname"> Second name</label>
+                <input type="text" name="lname" id="lname">
+            </div>
+            <div class="form-group">
+                <label id="email"> Email</label>
+                <input type="text" name="email" id="email">
+            </div>
+
+            <div class="form-group">
+
+                           <label id="university">University</label>
+
+                                <select id="university" name="university">
+
+                                        <option value="">-- Please select --</option>
+
+                                        <option value="su">Strathmore University</option>
+
+                                        <option value="uon">University of Nairobi</option>
+
+                                        <option value="jkuat">Jomo Kenyatta University of Agriculture and Technology
+                    </option>
+
+                                        <option value="ku">Kenyatta University</option>
+
+                                    </select>
+
+                            </div>
+            </div>
+
+            <div class="form-group">
+                <label id="gender"> Gender</label>
+                <input type="radio" name="gender" value="0">Male
+                <br>
+                <input type="radio" name="gender" value="1"> Female
+            </div>
+            <div class="form-group">
+                <label id="age"> Age</label>
+                <input type="radio" name="age" value="0">Under 18
+                <br>
+                <input type="radio" name="age" value="1"> Above 18
+            </div>
+            <div class="form-group">
+                <label id="participant-type"> Participant Type</label>
+                <input type="radio" name="participant-type" value="0">Spectator
+                <br>
+                <input type="radio" name="participant" value="1"> Racer
+            </div>
+            <div class="form-group">
+                <label id="meals"> Post Race Snacks</label>
+                <input type="checkbox" name="snacks[]" value="Watermelon">Watermelon
+                <br>
+                <input type="checkbox" name="snacks[]" value="Banana"> banana
+            </div>
+            <div class="form-group">
+                <input type="Submit" value="Submit">
+                <input type="reset" value="clear">
+            </div>
+
+        </form>
+    </section>
+</body>
+
+</html>
