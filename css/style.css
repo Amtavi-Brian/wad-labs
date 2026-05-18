@@ -72,5 +72,42 @@ color: var(--col-cream)
 }
 */
 body{
-    color: var(--col-coral);
+    
+    font-family: 'intrument sabs', san-serif;
+    font-size: 16px;
+    font-weight: 400;
+    background-color: var(--col-cream);
+    margin: 0;
+    line-height: 1.7;
+}
+h1, h2{
+   font-family: 'Young serif', serif;
+
+}
+header{
+   padding-top: 5px;
+   padding-bottom: 20px;
+   
+   text-align:center;
+   border-bottom-width: 2px;
+   border-bottom-style: solid;
+   border-bottom-color: var(--col-cyan);
+}
+header h1{
+   font-size: 3.5em;
+   letter-spacing: 8px;
+   text-transform: uppercase;
+   color: var(--col-coral);
+   margin-left: 8px;
+   margin-bottom: 0px;
+   margin-top: 0;
+   margin-right: 0px;
+
+
+
+}
+header > b {
+   color: var (var(--col-sunset));
+   letter-spacing: 2px;
+   font-size: 0.95em;
 }
