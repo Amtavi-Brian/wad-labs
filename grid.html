@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title> Grid Demo</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+</head>
+<style>
+    body{
+        margin: 0;
+        height: 100vh;
+        bfont-size: 34px;
+
+    }
+    .container{
+        display: grid;
+        grid-template-columns: 100px 1fr 100px;
+        grid-template-rows: 80px 1fr 40px;
+        grid-template-areas:
+            "header header header"
+            "l-aside main r-aside"
+            "footer footer footer";
+            gap: 8px;
+            padding: 8px;
+
+    }
+      header{
+        grid-area: header;
+        background-color: rgb(251, 31, 15);
+    }
+    #left-aside{
+        grid-area: l-aside;
+        background-color: rgb(9, 84, 9);
+    
+    }
+    main{
+        grid-area: main;
+        background-color: rgb(10, 57, 230);
+        height: 79vh;
+    }
+    #right-aside{
+        grid-area: r-aside;
+        background-color: rgb(164, 18, 201);
+    }
+    footer{
+        grid-area: footer;
+        background-color: brown;
+    }
+    </style>
+  
+<body>
+    <div class="container">
+        <header>Header</header>
+        <aside id="left-aside"> Left Aside </aside>
+        <main>Main</main>
+        <aside id="right-aside"> Right Aside</aside>
+        <footer>footer</footer>
+
+    </div>
+</body>
+</html>
