@@ -207,3 +207,18 @@ main ul li::marker{
 main ol li::marker{
    color: var(--col-coral);
 }
+img{
+   max-width: 100%;
+   border-radius: 10px;
+
+
+}
+footer p{
+   text-align: center;
+   color: var(--col-muted);
+
+}
+hr{
+   border: 1px Solid var(--col-cyan);
+
+}
