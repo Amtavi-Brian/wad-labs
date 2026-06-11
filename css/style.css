@@ -96,12 +96,14 @@ header{
 header h1{
    font-size: 3.5em;
    letter-spacing: 8px;
+   line-height: 1.1;
    text-transform: uppercase;
    color: var(--col-coral);
-   margin-left: 8px;
+   margin-left: 0;
    margin-bottom: 0px;
    margin-top: 0;
    margin-right: 0px;
+   white-space: nowrap;
 
 
 
@@ -268,6 +270,11 @@ Added to the head section
 @media screen and (max-width: 600px) {
    .character-grid{
       grid-template-columns: 1fr ;
+   }
+   header h1{
+      font-size: 2rem;
+      letter-spacing: 2px;
+      white-space: normal;
    }
    nav ul{
       flex-direction: column;
