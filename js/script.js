@@ -299,38 +299,127 @@ highlightSectionsBtn.addEventListener("click", event => {
 
     allSections.forEach(section => {
         section.classList.toggle("section-highlight");
-
     });
     
 });
 
-let nameInput = document.querySelector("#nameInput");
-let nameOutput = document.querySelector("#nameOutput");
-// When someone enetrs a name (input)
-nameInput.addEventListener("input", event =>{
-   //console.log("typing.....");
-   nameOutput.textContent = "Hello " + nameInput.value + "!";
+// case 3 - greetings
+let nameInput = document.querySelector("#nameInput");// textbox
+let nameOutput = document.querySelector("#nameOutput"); // paragraph
+//when someone enters a name input
+nameInput.addEventListener("input", event => {
+    // console.log("typing...");
+    nameOutput.textContent = "Hello " + nameInput.value + "!";
+});
+
+// case 4 - character counter
+let commentInput = document.querySelector("#commentInput"); // textarea
+let charCount = document.querySelector("#charCount"); // paragraph
+
+commentInput.addEventListener("input", event => {
+    let totalChars = commentInput.value.length; //number of characters typed into the textarea
+    charCount.textContent = "Character: "+totalChars;
+
+    //@TODO - modify this to count the number of words instead
+});
+
+// case 5 - keyboard event
+let keyOutput = document.querySelector("#keyOutput"); //paragraph
+document.addEventListener("keydown", event => {
+    keyOutput.textContent = "You pressed: "+ event.key;
+});
+
+//case 6 - adding items to a list
+let wishlistInput = document.querySelector("#wishlistInput"); // textbox
+let addWishListButton = document.querySelector("#wishlistForm button"); // add button
+let wishlistItems = document.querySelector("#wishlistItems"); // Unordered list (UL)
+
+addWishListButton.addEventListener("click", event => {
+    event.preventDefault(); // stop the form from being submitted
+
+    // we only want to addd when there is a value in the wishlistinput
+    if(wishlistInput.value != ""){
+        console.log("You typed: "+ wishlistInput.value);
+
+        // dynamic create elements
+        let li = document.createElement("li");
+        let button = document.createElement('button');
+        li.textContent = wishlistInput.value; //<li> TEXT CONTENT </li>
+        button.textContent = "Delete"; //<button> Delete </button>
+// add an eventListener for the new element
+button.addEventListener("click", event => {
+    li.remove(); // remove the li from the ul
+});
+        // add the button to the li
+        li.appendChild(button); // <li> textcontent <button></button> </li>
+        // add the new li to the existing ul(unordered list)
+        wishlistItems.appendChild(li);
+        // we clear the wishlistinput
+        wishlistInput.value = "";
+
+    }else{
+        alert("Please type a wish");
+    }
+
 
 });
 
-let commentInput = document.querySelector("#commentInput"); // textArea
-let charCount = document.querySelector("#charCount");
-commentInput.addEventListener("input", event=> {
-let totalChars = commentInput.value.length; // number of characters typed in the textArea
-charCount.textContent = "Characters: " +totalChars;
-//@TODO - modify this count the number of words instead
+// case 6b - remove elements from the list
+let deleteButtons = document.querySelectorAll("#wishlistItems button");
+console.log(deleteButtons);
+
+let firstDeleteButton = document.querySelector("#wishlistItems button");
+console.log(firstDeleteButton);
+// deleteButtons is a nodelist (ak.a) 1 or many buttons as a list []
+
+deleteButtons.forEach(button => {
+    
+    // one button at a time
+    button.addEventListener("click", event => {
+       // console.log("delete button has been clicked");
+       button.parentElement.remove();
+       //<li>
+       //Something <button>Delete</button>
+       // </li>
+       // button.closet ("li").remove();
+    });
 });
 
-//case 5 - keyboard event
-let keyOutput = document.querySelector("#keyOutput");
-document.addEventListener("keydown" ,event=> {
-   keyOutput.textContent = "You pressed: "+event.key;
-});
+// case 7 - form submit, show the submitted details
+let feedbackForm = document.querySelector("#feedbackForm");// form
+let feebackOutput = document.querySelector("#feedbackOutput");// div
+feedbackForm.addEventListener("submit", event => {
+    // prevent the form from being sumbitted normally
+    event.preventDefault(); 
+    //console.log("Form submitted");
+    // get the form inputs
 
-let wishListInput = document.querySelector("#wishListInput"); // textbox
-let addwishListButton = document.querySelector("#wishListForm button");
-let wishListItems = document.querySelector("#wishListItems"); // Unordered list (UL)
-addwishListButton .addEventListener("click", event =>{
-   event.preventDefault(); // stop the form from being submitted
-   console.log("You typed: "+ wishListInput.value);
+    let nameInput = document.querySelector("#fanName");
+    let emailInput = document.querySelector("#fanEmail");
+    let messageInput = document.querySelector("#fanMessage");
+
+    // make it clear for you
+    let name = nameInput.value;
+    let email = emailInput.value;
+    let message = messageInput.value;
+
+    // update the div (feedbakOutput) with the values
+    feedbackOutput.innerHTML = 
+    "<b>Feedback Submitted</b><br>" +
+    "<b>Name:</b> " + name + "<br>" +
+    "<b>Email:</b> " + email + "<br>" +
+    "<b>Message:</b> " + message;
+    nameInput.value = "";
+    emailInput.value = "";
+    messageInput.value = "";
+    // bonus
+    feedbackOutput.classList.add("Success-text");
+});
+let resetBtn = document.querySelector("#resetBtn");
+resetBtn.addEventListener("click", event => {
+    // undo changes
+    demoText.textContent = "Click the button to modify this text using JavaScript.";
+
+    // highlight sections - 
+
 });
